@@ -1,1 +1,1 @@
-< > !"£$%&/()=?^àèìòù Welcome to the gh4a wiki!
+< > '’ !"£$%&/()=?^àèìòù Welcome to the gh4a wiki!
